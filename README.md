@@ -1,5 +1,10 @@
 # Hi, I’m Alex
 
-I’m building TrayPost to let people work with their existing AI agents from their inbox.
+I’m a Product Manager vibe coding my way through ideas. I am building TrayPost (Global) to let people work with their existing AI agents from their inbox, and LawAdmin (KR) for small lawfirms and independent lawyers who need to manage their content and asset with ease.
 
-I write about the decisions behind the product in my [TrayPost build journal](https://github.com/avocado-mango/traypost-build-journal). In [How I limited mailbox provisioning across workers](https://github.com/avocado-mango/traypost-build-journal/blob/main/case-studies/mailbox-provisioning.md), I explain why I put a shared quota and pause control around mailbox creation.
+I write about the decisions behind the product in my journals. Check it out [TrayPost build journal](https://github.com/avocado-mango/traypost-build-journal). 
+
+[leo.lawdmin.com 
+](https://leo.lawdmin.com/ko)
+[traypost.com/signin
+](https://traypost.com/sign-in)
