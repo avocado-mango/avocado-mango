@@ -4,6 +4,8 @@ I’m a Product Manager vibe coding my way through ideas. I am building TrayPost
 
 I write about the decisions behind the product in my journals. Check it out [TrayPost build journal](https://github.com/avocado-mango/traypost-build-journal). 
 
+Also, if you have time, check out my products too :)
+
 [leo.lawdmin.com 
 ](https://leo.lawdmin.com/ko)
 [traypost.com/signin
